@@ -20,3 +20,6 @@ Anti defeat measures
 * Shutdown, Suspend, Run, Upgrade
 * Custom Game List Management
 * Custom Educationals List Management
+
+#Alerts#
+* Defeat detection
