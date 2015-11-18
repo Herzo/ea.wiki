@@ -17,3 +17,5 @@ Anti defeat measures
 
 #Remote Administration#
 * Shutdown, Suspend, Run, Upgrade
+* Custom Game List Management
+* Custom Educationals List Management
