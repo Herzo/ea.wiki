@@ -11,6 +11,7 @@ Anti defeat measures
 * Independent Game Minutes Ratio's for games and educationals
 * Edit Minutes Remaining
 * Vouches
+* Share Game Minutes between devices
 
 #Reporting#
 * Event Timeline
