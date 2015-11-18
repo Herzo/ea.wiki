@@ -6,3 +6,14 @@ Anti defeat measures
     1. termination - User can close EA to defeat game regulation
     2. modifying games list - User can remove a entry to defeat game regulation
     3. modifying educationals list - User can add a game to defeat game regulation
+
+#Game Minutes#
+* Independent Game Minutes Ratio's for games and educationals
+* Edit Minutes Remaining
+* Vouches
+
+#Reporting#
+* Event Timeline
+
+#Remote Administration#
+* Shutdown, Suspend, Run, Upgrade
