@@ -23,3 +23,4 @@ Anti defeat measures
 
 #Alerts#
 * Defeat detection
+* Email Alert whenever the games or educationals list are changed on the client
